@@ -3,16 +3,15 @@
 ## Ticket Information
 
 | Field | Details |
-|---|---|
 | Ticket ID | LAB-003 |
 | Category | Account Termination / Security |
 | Priority | High |
 | Status | Closed |
-| Requester | Human Resources / User's Manager |
-| Assigned Technician | Your Name |
+| Requester | Human Resources |
+| Assigned Technician | Shaaf Chauhan |
 | User | John Smith |
 | Environment | Microsoft Entra ID and Microsoft 365 |
-| Completion Date | YYYY-MM-DD |
+| Completion Date | 2026-07-20 |
 
 ## Business Scenario
 
@@ -40,8 +39,9 @@ The following work was included:
 4. Reviewed the user's Microsoft Entra ID group memberships.
 5. Removed department-specific and access-related memberships, including:
    - `SG-Finance`
-   - `SG-VPN-Users`, if assigned
-   - Other groups that were no longer required
+   - `SG-All-Employees`
+   - `SG-M365-Standard-License`
+   - `SG-MFA-Required`
 6. Confirmed that the user did not retain an administrative directory role.
 7. Documented the required mailbox and data-retention actions.
 8. Preserved the account rather than immediately deleting it.

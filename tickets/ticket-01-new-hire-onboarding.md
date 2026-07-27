@@ -11,7 +11,7 @@
 | Assigned Technician | Shaaf Chauhan |
 | User | John Smith |
 | Environment | Microsoft Entra ID and Microsoft 365 |
-| Completion Date | 2026-07-26 |
+| Completion Date | 2026-07-27 |
 
 ## Business Scenario
 
